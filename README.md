@@ -1,4 +1,4 @@
-# Mi Negocio PRO — v1.1
+# Mi Negocio PRO — v1.2
 
 MVP web con registro de usuarios, inicio de sesión y movimientos persistentes en Supabase.
 
@@ -75,4 +75,8 @@ Para subir la web a un alojamiento estático, utiliza la carpeta dist generada. 
 
 ## Estado y límites
 
-La compilación de producción ha sido comprobada. También se verificó que la URL y clave pública responden a la API de Auth y que la lectura anónima de movimientos es rechazada. La prueba completa con las cuentas reales requiere ejecutar el SQL anterior y confirmar el correo. No se han modificado directamente el repositorio de GitHub ni el servidor Supabase. Los perfiles PRO, el pago, el PDF, la PWA y el APK todavía no están implementados.
+La compilación de producción ha sido comprobada. También se verificó que la URL y clave pública responden a la API de Auth y que la lectura anónima de movimientos es rechazada. La prueba completa con las cuentas reales requiere ejecutar el SQL anterior y confirmar el correo. No se han modificado directamente el repositorio de GitHub ni el servidor Supabase. Los perfiles PRO, el pago, el PDF y la PWA todavía no están implementados. El flujo para compilar un APK beta en GitHub Actions está preparado; consulta README-ANDROID.md para generar y publicar la beta.
+
+## Android
+
+Sigue [README-ANDROID.md](README-ANDROID.md) para compilar el APK con GitHub Actions, configurar los enlaces de Supabase y descargarlo desde GitHub Releases.

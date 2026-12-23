@@ -3,3 +3,10 @@ dist
 .env
 .env.local
 .DS_Store
+
+# Proyecto nativo generado automáticamente en GitHub Actions.
+android/
+*.jks
+*.keystore
+.env.*
+!.env.example
